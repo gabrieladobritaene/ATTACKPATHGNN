@@ -1,0 +1,82 @@
+[
+  {
+    "variant": "FULL MODEL (ours)",
+    "best_val_f1": 0.9411987835839019,
+    "test_acc": 0.9412706887346503,
+    "test_precision": 0.9432132761749827,
+    "test_recall": 0.9412706887346503,
+    "test_f1": 0.941206266042859,
+    "confusion_matrix": [
+      [
+        1701,
+        172
+      ],
+      [
+        48,
+        1825
+      ]
+    ],
+    "params": 1755907,
+    "train_time_s": 1648.0620408999966
+  },
+  {
+    "variant": "No Conjunction (mean pooling)",
+    "best_val_f1": 0.9427666817711415,
+    "test_acc": 0.9407367859049653,
+    "test_precision": 0.9435059412401666,
+    "test_recall": 0.9407367859049653,
+    "test_f1": 0.9406441346031138,
+    "confusion_matrix": [
+      [
+        1688,
+        185
+      ],
+      [
+        37,
+        1836
+      ]
+    ],
+    "params": 1723139,
+    "train_time_s": 1325.292929999996
+  },
+  {
+    "variant": "No Interference (no func edges)",
+    "best_val_f1": 0.9433491354828512,
+    "test_acc": 0.9407367859049653,
+    "test_precision": 0.9424930706698662,
+    "test_recall": 0.9407367859049653,
+    "test_f1": 0.940677922575962,
+    "confusion_matrix": [
+      [
+        1703,
+        170
+      ],
+      [
+        52,
+        1821
+      ]
+    ],
+    "params": 1096963,
+    "train_time_s": 2057.8230205000145
+  },
+  {
+    "variant": "No Preconditions (baseline GNN)",
+    "best_val_f1": 0.9390605575324072,
+    "test_acc": 0.9386011745862253,
+    "test_precision": 0.9404089441396285,
+    "test_recall": 0.9386011745862253,
+    "test_f1": 0.9385381031231302,
+    "confusion_matrix": [
+      [
+        1698,
+        175
+      ],
+      [
+        55,
+        1818
+      ]
+    ],
+    "params": 602370,
+    "train_time_s": 774.6323848000029
+  }
+]

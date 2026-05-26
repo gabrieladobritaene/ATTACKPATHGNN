@@ -1,0 +1,2576 @@
+{
+  "evaluated_at": "2026-05-08T09:22:01",
+  "seed": 42,
+  "model_path": "checkpoints/seed_3_best.pt",
+  "model_sha256_16": "be721cc3d04a38b4",
+  "dataset_dir": "C:\\Users\\gabri\\Desktop\\pachete software\\aplicatii 1091\\Proiect-Pachete-Software\\pythonProject\\smartbugs-curated",
+  "dataset_commit": "230e649123477eff332742a59a1c7cc6dc286cab",
+  "rule_conjunctions": {
+    "Reentrancy": [
+      "externally_callable",
+      "has_external_call",
+      "state_after_call",
+      "no_reentrancy_guard"
+    ],
+    "Access Control": [
+      "externally_callable",
+      "no_access_control",
+      "shares_mutable_state"
+    ],
+    "Arithmetic": [
+      "unchecked_arithmetic"
+    ],
+    "Unchecked Return": [
+      "has_external_call"
+    ]
+  },
+  "rule_threshold": 0.5,
+  "columns": [
+    "Ours (rule-only)",
+    "Ours (full)"
+  ],
+  "buckets": {
+    "Access Control": {
+      "total": 18,
+      "Ours (rule-only)": {
+        "detected": 2,
+        "failed": 0
+      },
+      "Ours (full)": {
+        "detected": 15,
+        "failed": 0
+      }
+    },
+    "Arithmetic": {
+      "total": 15,
+      "Ours (rule-only)": {
+        "detected": 4,
+        "failed": 0
+      },
+      "Ours (full)": {
+        "detected": 15,
+        "failed": 0
+      }
+    },
+    "Bad Randomness": {
+      "total": 8,
+      "Ours (rule-only)": {
+        "detected": 0,
+        "failed": 0
+      },
+      "Ours (full)": {
+        "detected": 8,
+        "failed": 0
+      }
+    },
+    "DoS": {
+      "total": 6,
+      "Ours (rule-only)": {
+        "detected": 0,
+        "failed": 0
+      },
+      "Ours (full)": {
+        "detected": 6,
+        "failed": 0
+      }
+    },
+    "Front-Running": {
+      "total": 4,
+      "Ours (rule-only)": {
+        "detected": 0,
+        "failed": 0
+      },
+      "Ours (full)": {
+        "detected": 4,
+        "failed": 0
+      }
+    },
+    "Other": {
+      "total": 3,
+      "Ours (rule-only)": {
+        "detected": 0,
+        "failed": 0
+      },
+      "Ours (full)": {
+        "detected": 3,
+        "failed": 0
+      }
+    },
+    "Reentrancy": {
+      "total": 31,
+      "Ours (rule-only)": {
+        "detected": 1,
+        "failed": 0
+      },
+      "Ours (full)": {
+        "detected": 30,
+        "failed": 0
+      }
+    },
+    "Short Address": {
+      "total": 1,
+      "Ours (rule-only)": {
+        "detected": 0,
+        "failed": 0
+      },
+      "Ours (full)": {
+        "detected": 1,
+        "failed": 0
+      }
+    },
+    "Time Manipulation": {
+      "total": 5,
+      "Ours (rule-only)": {
+        "detected": 0,
+        "failed": 1
+      },
+      "Ours (full)": {
+        "detected": 5,
+        "failed": 0
+      }
+    },
+    "Unchecked Return": {
+      "total": 52,
+      "Ours (rule-only)": {
+        "detected": 17,
+        "failed": 0
+      },
+      "Ours (full)": {
+        "detected": 41,
+        "failed": 0
+      }
+    }
+  },
+  "contracts": [
+    {
+      "name": "FibonacciBalance",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": true
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.1418,
+      "model_pred": 0
+    },
+    {
+      "name": "arbitrary_location_write_simple",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8992,
+      "model_pred": 1
+    },
+    {
+      "name": "incorrect_constructor_name1",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9074,
+      "model_pred": 1
+    },
+    {
+      "name": "incorrect_constructor_name2",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9264,
+      "model_pred": 1
+    },
+    {
+      "name": "incorrect_constructor_name3",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9267,
+      "model_pred": 1
+    },
+    {
+      "name": "mapping_write",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9518,
+      "model_pred": 1
+    },
+    {
+      "name": "multiowned_vulnerable",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6547,
+      "model_pred": 1
+    },
+    {
+      "name": "mycontract",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9746,
+      "model_pred": 1
+    },
+    {
+      "name": "parity_wallet_bug_1",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 27,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": true,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.0009,
+      "model_pred": 0
+    },
+    {
+      "name": "parity_wallet_bug_2",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 23,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": true,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.0938,
+      "model_pred": 0
+    },
+    {
+      "name": "phishable",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.965,
+      "model_pred": 1
+    },
+    {
+      "name": "proxy",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.774,
+      "model_pred": 1
+    },
+    {
+      "name": "rubixi",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 18,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.7542,
+      "model_pred": 1
+    },
+    {
+      "name": "simple_suicide",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8792,
+      "model_pred": 1
+    },
+    {
+      "name": "unprotected0",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8804,
+      "model_pred": 1
+    },
+    {
+      "name": "wallet_02_refund_nosub",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": true,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9873,
+      "model_pred": 1
+    },
+    {
+      "name": "wallet_03_wrong_constructor",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": true,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9804,
+      "model_pred": 1
+    },
+    {
+      "name": "wallet_04_confused_sign",
+      "vuln_type": "Access Control",
+      "vuln_type_raw": "access_control",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": true,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9815,
+      "model_pred": 1
+    },
+    {
+      "name": "BECToken",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 19,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9102,
+      "model_pred": 1
+    },
+    {
+      "name": "insecure_transfer",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.9729,
+      "model_pred": 1
+    },
+    {
+      "name": "integer_overflow_1",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.9337,
+      "model_pred": 1
+    },
+    {
+      "name": "integer_overflow_add",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9436,
+      "model_pred": 1
+    },
+    {
+      "name": "integer_overflow_benign_1",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9299,
+      "model_pred": 1
+    },
+    {
+      "name": "integer_overflow_mapping_sym_1",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9782,
+      "model_pred": 1
+    },
+    {
+      "name": "integer_overflow_minimal",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9338,
+      "model_pred": 1
+    },
+    {
+      "name": "integer_overflow_mul",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9319,
+      "model_pred": 1
+    },
+    {
+      "name": "integer_overflow_multitx_multifunc_feasible",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9257,
+      "model_pred": 1
+    },
+    {
+      "name": "integer_overflow_multitx_onefunc_feasible",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9311,
+      "model_pred": 1
+    },
+    {
+      "name": "overflow_simple_add",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9572,
+      "model_pred": 1
+    },
+    {
+      "name": "overflow_single_tx",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 6,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8903,
+      "model_pred": 1
+    },
+    {
+      "name": "timelock",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": true,
+        "Access Control": true,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9936,
+      "model_pred": 1
+    },
+    {
+      "name": "token",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.9696,
+      "model_pred": 1
+    },
+    {
+      "name": "tokensalechallenge",
+      "vuln_type": "Arithmetic",
+      "vuln_type_raw": "arithmetic",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": true,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.9739,
+      "model_pred": 1
+    },
+    {
+      "name": "blackjack",
+      "vuln_type": "Bad Randomness",
+      "vuln_type_raw": "bad_randomness",
+      "rule_n_funcs": 15,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": true,
+        "Arithmetic": true,
+        "Unchecked Return": true
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9573,
+      "model_pred": 1
+    },
+    {
+      "name": "etheraffle",
+      "vuln_type": "Bad Randomness",
+      "vuln_type_raw": "bad_randomness",
+      "rule_n_funcs": 8,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": true,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": true
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.875,
+      "model_pred": 1
+    },
+    {
+      "name": "guess_the_random_number",
+      "vuln_type": "Bad Randomness",
+      "vuln_type_raw": "bad_randomness",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9743,
+      "model_pred": 1
+    },
+    {
+      "name": "lottery",
+      "vuln_type": "Bad Randomness",
+      "vuln_type_raw": "bad_randomness",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.7869,
+      "model_pred": 1
+    },
+    {
+      "name": "lucky_doubler",
+      "vuln_type": "Bad Randomness",
+      "vuln_type_raw": "bad_randomness",
+      "rule_n_funcs": 13,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": true
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8029,
+      "model_pred": 1
+    },
+    {
+      "name": "old_blockhash",
+      "vuln_type": "Bad Randomness",
+      "vuln_type_raw": "bad_randomness",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": true,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9876,
+      "model_pred": 1
+    },
+    {
+      "name": "random_number_generator",
+      "vuln_type": "Bad Randomness",
+      "vuln_type_raw": "bad_randomness",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9527,
+      "model_pred": 1
+    },
+    {
+      "name": "smart_billions",
+      "vuln_type": "Bad Randomness",
+      "vuln_type_raw": "bad_randomness",
+      "rule_n_funcs": 45,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": true,
+        "Access Control": true,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9999,
+      "model_pred": 1
+    },
+    {
+      "name": "auction",
+      "vuln_type": "DoS",
+      "vuln_type_raw": "denial_of_service",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.894,
+      "model_pred": 1
+    },
+    {
+      "name": "dos_address",
+      "vuln_type": "DoS",
+      "vuln_type_raw": "denial_of_service",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9523,
+      "model_pred": 1
+    },
+    {
+      "name": "dos_number",
+      "vuln_type": "DoS",
+      "vuln_type_raw": "denial_of_service",
+      "rule_n_funcs": 5,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9381,
+      "model_pred": 1
+    },
+    {
+      "name": "dos_simple",
+      "vuln_type": "DoS",
+      "vuln_type_raw": "denial_of_service",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.938,
+      "model_pred": 1
+    },
+    {
+      "name": "list_dos",
+      "vuln_type": "DoS",
+      "vuln_type_raw": "denial_of_service",
+      "rule_n_funcs": 9,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": true
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9854,
+      "model_pred": 1
+    },
+    {
+      "name": "send_loop",
+      "vuln_type": "DoS",
+      "vuln_type_raw": "denial_of_service",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9697,
+      "model_pred": 1
+    },
+    {
+      "name": "ERC20",
+      "vuln_type": "Front-Running",
+      "vuln_type_raw": "front_running",
+      "rule_n_funcs": 10,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9625,
+      "model_pred": 1
+    },
+    {
+      "name": "FindThisHash",
+      "vuln_type": "Front-Running",
+      "vuln_type_raw": "front_running",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9572,
+      "model_pred": 1
+    },
+    {
+      "name": "eth_tx_order_dependence_minimal",
+      "vuln_type": "Front-Running",
+      "vuln_type_raw": "front_running",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9469,
+      "model_pred": 1
+    },
+    {
+      "name": "odds_and_evens",
+      "vuln_type": "Front-Running",
+      "vuln_type_raw": "front_running",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.7927,
+      "model_pred": 1
+    },
+    {
+      "name": "crypto_roulette",
+      "vuln_type": "Other",
+      "vuln_type_raw": "other",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8788,
+      "model_pred": 1
+    },
+    {
+      "name": "name_registrar",
+      "vuln_type": "Other",
+      "vuln_type_raw": "other",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9778,
+      "model_pred": 1
+    },
+    {
+      "name": "open_address_lottery",
+      "vuln_type": "Other",
+      "vuln_type_raw": "other",
+      "rule_n_funcs": 6,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9694,
+      "model_pred": 1
+    },
+    {
+      "name": "0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 6,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6021,
+      "model_pred": 1
+    },
+    {
+      "name": "0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6076,
+      "model_pred": 1
+    },
+    {
+      "name": "0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 6,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.5957,
+      "model_pred": 1
+    },
+    {
+      "name": "0x4e73b32ed6c35f570686b89848e5f39f20ecc106",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 6,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.5788,
+      "model_pred": 1
+    },
+    {
+      "name": "0x561eac93c92360949ab1f1403323e6db345cbf31",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 6,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6021,
+      "model_pred": 1
+    },
+    {
+      "name": "0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 7,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6091,
+      "model_pred": 1
+    },
+    {
+      "name": "0x7541b76cb60f4c60af330c208b0623b7f54bf615",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6202,
+      "model_pred": 1
+    },
+    {
+      "name": "0x7a8721a9d64c74da899424c1b52acbf58ddc9782",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 5,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.4766,
+      "model_pred": 0
+    },
+    {
+      "name": "0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6202,
+      "model_pred": 1
+    },
+    {
+      "name": "0x8c7777c45481dba411450c228cb692ac3d550344",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6565,
+      "model_pred": 1
+    },
+    {
+      "name": "0x93c32845fae42c83a70e5f06214c8433665c2ab5",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6202,
+      "model_pred": 1
+    },
+    {
+      "name": "0x941d225236464a25eb18076df7da6a91d0f95e9e",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.7562,
+      "model_pred": 1
+    },
+    {
+      "name": "0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 6,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.5858,
+      "model_pred": 1
+    },
+    {
+      "name": "0xaae1f51cf3339f18b6d3f3bdc75a5facd744b0b8",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 6,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6078,
+      "model_pred": 1
+    },
+    {
+      "name": "0xb5e1b1ee15c6fa0e48fce100125569d430f1bd12",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6218,
+      "model_pred": 1
+    },
+    {
+      "name": "0xb93430ce38ac4a6bb47fb1fc085ea669353fd89e",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6076,
+      "model_pred": 1
+    },
+    {
+      "name": "0xbaf51e761510c1a11bf48dd87c0307ac8a8c8a4f",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6565,
+      "model_pred": 1
+    },
+    {
+      "name": "0xbe4041d55db380c5ae9d4a9b9703f1ed4e7e3888",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 6,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.5858,
+      "model_pred": 1
+    },
+    {
+      "name": "0xcead721ef5b11f1a7b530171aab69b16c5e66b6e",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6202,
+      "model_pred": 1
+    },
+    {
+      "name": "0xf015c35649c82f5467c9c74b7f28ee67665aad68",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6202,
+      "model_pred": 1
+    },
+    {
+      "name": "etherbank",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9204,
+      "model_pred": 1
+    },
+    {
+      "name": "etherstore",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9801,
+      "model_pred": 1
+    },
+    {
+      "name": "modifier_reentrancy",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.758,
+      "model_pred": 1
+    },
+    {
+      "name": "reentrance",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9424,
+      "model_pred": 1
+    },
+    {
+      "name": "reentrancy_bonus",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9648,
+      "model_pred": 1
+    },
+    {
+      "name": "reentrancy_cross_function",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8975,
+      "model_pred": 1
+    },
+    {
+      "name": "reentrancy_dao",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9328,
+      "model_pred": 1
+    },
+    {
+      "name": "reentrancy_insecure",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9291,
+      "model_pred": 1
+    },
+    {
+      "name": "reentrancy_simple",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.883,
+      "model_pred": 1
+    },
+    {
+      "name": "simple_dao",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9057,
+      "model_pred": 1
+    },
+    {
+      "name": "spank_chain_payment",
+      "vuln_type": "Reentrancy",
+      "vuln_type_raw": "reentrancy",
+      "rule_n_funcs": 28,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": true,
+        "Access Control": true,
+        "Arithmetic": true,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.9994,
+      "model_pred": 1
+    },
+    {
+      "name": "short_address_example",
+      "vuln_type": "Short Address",
+      "vuln_type_raw": "short_addresses",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9746,
+      "model_pred": 1
+    },
+    {
+      "name": "ether_lotto",
+      "vuln_type": "Time Manipulation",
+      "vuln_type_raw": "time_manipulation",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": true
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8793,
+      "model_pred": 1
+    },
+    {
+      "name": "governmental_survey",
+      "vuln_type": "Time Manipulation",
+      "vuln_type_raw": "time_manipulation",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8741,
+      "model_pred": 1
+    },
+    {
+      "name": "lottopollo",
+      "vuln_type": "Time Manipulation",
+      "vuln_type_raw": "time_manipulation",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9236,
+      "model_pred": 1
+    },
+    {
+      "name": "roulette",
+      "vuln_type": "Time Manipulation",
+      "vuln_type_raw": "time_manipulation",
+      "rule_n_funcs": 0,
+      "rule_err": "no_functions",
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "model_err": null,
+      "model_p_vuln": 0.8493,
+      "model_pred": 1
+    },
+    {
+      "name": "timed_crowdsale",
+      "vuln_type": "Time Manipulation",
+      "vuln_type_raw": "time_manipulation",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9673,
+      "model_pred": 1
+    },
+    {
+      "name": "0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 15,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": true,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.4036,
+      "model_pred": 0
+    },
+    {
+      "name": "0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9699,
+      "model_pred": 1
+    },
+    {
+      "name": "0x19cf8481ea15427a98ba3cdd6d9e14690011ab10",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 44,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": true,
+        "Access Control": true,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.996,
+      "model_pred": 1
+    },
+    {
+      "name": "0x2972d548497286d18e92b5fa1f8f9139e5653fd2",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9443,
+      "model_pred": 1
+    },
+    {
+      "name": "0x39cfd754c85023648bf003bea2dd498c5612abfa",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 7,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.604,
+      "model_pred": 1
+    },
+    {
+      "name": "0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 8,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6438,
+      "model_pred": 1
+    },
+    {
+      "name": "0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8811,
+      "model_pred": 1
+    },
+    {
+      "name": "0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.8689,
+      "model_pred": 1
+    },
+    {
+      "name": "0x4051334adc52057aca763453820cb0e045076ef3",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9395,
+      "model_pred": 1
+    },
+    {
+      "name": "0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9205,
+      "model_pred": 1
+    },
+    {
+      "name": "0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9368,
+      "model_pred": 1
+    },
+    {
+      "name": "0x524960d55174d912768678d8c606b4d50b79d7b1",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.9545,
+      "model_pred": 1
+    },
+    {
+      "name": "0x52d2e0f9b01101a59b38a3d05c80b7618aeed984",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 5,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.8759,
+      "model_pred": 1
+    },
+    {
+      "name": "0x5aa88d2901c68fda244f1d0584400368d2c8e739",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8811,
+      "model_pred": 1
+    },
+    {
+      "name": "0x610495793564aed0f9c7fc48dc4c7c9151d34fd6",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8238,
+      "model_pred": 1
+    },
+    {
+      "name": "0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 7,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6091,
+      "model_pred": 1
+    },
+    {
+      "name": "0x663e4229142a27f00bafb5d087e1e730648314c3",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 108,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": true,
+        "Access Control": true,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.0298,
+      "model_pred": 0
+    },
+    {
+      "name": "0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.9365,
+      "model_pred": 1
+    },
+    {
+      "name": "0x78c2a1e91b52bca4130b6ed9edd9fbcfd4671c37",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.8689,
+      "model_pred": 1
+    },
+    {
+      "name": "0x7a4349a749e59a5736efb7826ee3496a2dfd5489",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.8822,
+      "model_pred": 1
+    },
+    {
+      "name": "0x7d09edb07d23acb532a82be3da5c17d9d85806b4",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 15,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": true,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.3997,
+      "model_pred": 0
+    },
+    {
+      "name": "0x806a6bd219f162442d992bdc4ee6eba1f2c5a707",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.8822,
+      "model_pred": 1
+    },
+    {
+      "name": "0x84d9ec85c9c568eb332b7226a8f826d897e0a4a8",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 6,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.0645,
+      "model_pred": 0
+    },
+    {
+      "name": "0x89c1b3807d4c67df034fffb62f3509561218d30b",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 10,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": true,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.0,
+      "model_pred": 0
+    },
+    {
+      "name": "0x8fd1e427396ddb511533cf9abdbebd0a7e08da35",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 8,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.6438,
+      "model_pred": 1
+    },
+    {
+      "name": "0x958a8f594101d2c0485a52319f29b2647f2ebc06",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 11,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.1238,
+      "model_pred": 0
+    },
+    {
+      "name": "0x9d06cbafa865037a01d322d3f4222fa3e04e5488",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 4,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.7048,
+      "model_pred": 1
+    },
+    {
+      "name": "0xa1fceeff3acc57d257b917e30c4df661401d6431",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9115,
+      "model_pred": 1
+    },
+    {
+      "name": "0xa46edd6a9a93feec36576ee5048146870ea2c3ae",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9395,
+      "model_pred": 1
+    },
+    {
+      "name": "0xb0510d68f210b7db66e8c7c814f22680f2b8d1d6",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 11,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.448,
+      "model_pred": 0
+    },
+    {
+      "name": "0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 5,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9453,
+      "model_pred": 1
+    },
+    {
+      "name": "0xb37f18af15bafb869a065b61fc83cfc44ed9cc27",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8241,
+      "model_pred": 1
+    },
+    {
+      "name": "0xb620cee6b52f96f3c6b253e6eea556aa2d214a99",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 17,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.2549,
+      "model_pred": 0
+    },
+    {
+      "name": "0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8384,
+      "model_pred": 1
+    },
+    {
+      "name": "0xbaa3de6504690efb064420d89e871c27065cdd52",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 5,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9453,
+      "model_pred": 1
+    },
+    {
+      "name": "0xbebbfe5b549f5db6e6c78ca97cac19d1fb03082c",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 5,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9453,
+      "model_pred": 1
+    },
+    {
+      "name": "0xd2018bfaa266a9ec0a1a84b061640faa009def76",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.8822,
+      "model_pred": 1
+    },
+    {
+      "name": "0xd5967fed03e85d1cce44cab284695b41bc675b5c",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9395,
+      "model_pred": 1
+    },
+    {
+      "name": "0xdb1c55f6926e7d847ddf8678905ad871a68199d2",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.9038,
+      "model_pred": 1
+    },
+    {
+      "name": "0xe09b1ab8111c2729a76f16de96bc86a7af837928",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 20,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.3059,
+      "model_pred": 0
+    },
+    {
+      "name": "0xe4eabdca81e31d9acbc4af76b30f532b6ed7f3bf",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.8822,
+      "model_pred": 1
+    },
+    {
+      "name": "0xe82f0742a71a02b9e9ffc142fdcb6eb1ed06fb87",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.9038,
+      "model_pred": 1
+    },
+    {
+      "name": "0xe894d54dca59cb53fe9cbc5155093605c7068220",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9274,
+      "model_pred": 1
+    },
+    {
+      "name": "0xec329ffc97d75fe03428ae155fc7793431487f63",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 10,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.1216,
+      "model_pred": 0
+    },
+    {
+      "name": "0xf2570186500a46986f3139f65afedc2afe4f445d",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9095,
+      "model_pred": 1
+    },
+    {
+      "name": "0xf29ebe930a539a60279ace72c707cba851a57707",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.8636,
+      "model_pred": 1
+    },
+    {
+      "name": "0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 3,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.8775,
+      "model_pred": 1
+    },
+    {
+      "name": "etherpot_lotto",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 13,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9898,
+      "model_pred": 1
+    },
+    {
+      "name": "king_of_the_ether_throne",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 5,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": true,
+        "Unchecked Return": true
+      },
+      "rule_detected": true,
+      "model_err": null,
+      "model_p_vuln": 0.3934,
+      "model_pred": 0
+    },
+    {
+      "name": "lotto",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9552,
+      "model_pred": 1
+    },
+    {
+      "name": "mishandled",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 1,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9766,
+      "model_pred": 1
+    },
+    {
+      "name": "unchecked_return_value",
+      "vuln_type": "Unchecked Return",
+      "vuln_type_raw": "unchecked_low_level_calls",
+      "rule_n_funcs": 2,
+      "rule_err": null,
+      "rule_fired": {
+        "Reentrancy": false,
+        "Access Control": false,
+        "Arithmetic": false,
+        "Unchecked Return": false
+      },
+      "rule_detected": false,
+      "model_err": null,
+      "model_p_vuln": 0.9882,
+      "model_pred": 1
+    }
+  ]
+}

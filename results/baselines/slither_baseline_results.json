@@ -1,0 +1,7 @@
+{
+  "n_tested": 1292,
+  "n_failed": 2454,
+  "slither_high_f1": 0.10415094339622641,
+  "slither_any_f1": 0.2738810955243821,
+  "attackpathgnn_f1": 0.941
+}

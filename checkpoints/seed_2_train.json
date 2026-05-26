@@ -1,0 +1,7 @@
+{
+  "seed": 2,
+  "status": "ok",
+  "checkpoint": "checkpoints\\seed_2_best.pt",
+  "elapsed_sec": 2342.9,
+  "epochs": 15
+}

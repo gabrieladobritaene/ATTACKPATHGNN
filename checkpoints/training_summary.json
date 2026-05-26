@@ -1,0 +1,48 @@
+{
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "epochs": 15,
+  "max_samples_per_class": 2000,
+  "runs": [
+    {
+      "seed": 1,
+      "status": "ok",
+      "checkpoint": "checkpoints\\seed_1_best.pt",
+      "elapsed_sec": 2373.1,
+      "epochs": 15
+    },
+    {
+      "seed": 2,
+      "status": "ok",
+      "checkpoint": "checkpoints\\seed_2_best.pt",
+      "elapsed_sec": 2342.9,
+      "epochs": 15
+    },
+    {
+      "seed": 3,
+      "status": "ok",
+      "checkpoint": "checkpoints\\seed_3_best.pt",
+      "elapsed_sec": 2335.9,
+      "epochs": 15
+    },
+    {
+      "seed": 4,
+      "status": "ok",
+      "checkpoint": "checkpoints\\seed_4_best.pt",
+      "elapsed_sec": 2501.9,
+      "epochs": 15
+    },
+    {
+      "seed": 5,
+      "status": "ok",
+      "checkpoint": "checkpoints\\seed_5_best.pt",
+      "elapsed_sec": 2371.5,
+      "epochs": 15
+    }
+  ]
+}
